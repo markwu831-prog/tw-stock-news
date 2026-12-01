@@ -299,3 +299,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-11-30,2026-11-30,8,12/4 預定,本週五公布 11 月非農就業，12/8～9 聯準會會議,市場預估新增約 9 萬人；12 月升息一碼已幾乎完全反映,利率,VOO;QQQ;NASDAQ,neutral,https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021
 2026-11-30,2026-11-30,9,12/1 預定,明天公布 ISM 製造業指數與 JOLTS,ISM 預估約 55，前值 55.5,總經,VOO,neutral,https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/
 2026-11-30,2026-11-30,10,本週,Marvell、Salesforce 本週公布財報,Marvell 是 AI 客製晶片指標,財報,SMH;SOX,neutral,https://mlq.ai/news/week-ahead-us-jobs-report-rbi-decision-huang-hearing-marvell-earnings/
+2026-12-01,2026-12-01,1,12/1 韓股收盤,KOSPI 開高走低，收 +1.21%,盤中一度漲逾 3%（高點 5393），收 5284.58；SK 海力士盤中漲逾 7%，收 +1.86%，三星 +0.78%,亞洲股市,MU;SMH;SOX,down,https://www.koreatimes.co.kr/economy/20261201/kospi-extends-4-day-winning-streak-as-strong-chip-exports-lift-investor-sentiment
+2026-12-01,2026-12-01,2,12/1 台股收盤,台股 +1.02% 收 41540，盤中高點 42291 後漲幅收斂,台積電收平盤 2280；聯發科 +4.1%,亞洲股市,TSM;SMH,neutral,https://www.cna.com.tw/news/afe/202612010146.aspx
+2026-12-01,2026-12-01,3,12/1,韓國 11 月出口年增 100.2%，創單月新高,半導體出口帶動，高於路透調查預估,總經,MU;SMH,up,https://www.koreajoongangdaily.com/business/kospi-closes-up-121-as-winning-streak-continues-on-ai-boost/13000636
+2026-12-01,2026-12-01,4,12/1,研調：新管制恐讓輝達 GPU 少出貨約 50 萬顆，明年 ASIC 出貨首度超車 GPU,DIGITIMES 估輝達 2027 年出貨年增率由 18.2% 降到 11.7%,半導體,NVDA;AMD,down,https://www.cna.com.tw/news/afe/202612010165.aspx
+2026-12-01,2026-12-01,5,12/1 美東,黃仁勳今天接受眾議院三個委員會閉門約談,議題是中國取得先進 AI 晶片與國安風險；輝達法務長 12/2 接著出席,監管,NVDA,down,https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/
+2026-12-01,2026-12-01,6,11/30,輝達擴大出口管制，要求海外雲端業者用晶片追蹤工具,防堵晶片走私與轉賣到中國,半導體,NVDA,neutral,https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html
+2026-12-01,2026-12-01,7,12/1,美債殖利率走高，10 年期約 4.97%,市場已反映 1 月前升息約 42 個基點,利率,VOO;QQQ;NASDAQ,down,https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html
+2026-12-01,2026-12-01,8,12/1 預定,今天公布 ISM 製造業指數與 JOLTS 職缺,ISM 預估約 55（前值 55.5），JOLTS 預估約 740 萬,總經,VOO,neutral,https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html
+2026-12-01,2026-12-01,9,12/1 盤後,Marvell 今天盤後公布財報,財測營收 31.5 億美元（±5%），是 AI 客製晶片指標,財報,SMH;SOX,neutral,https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results
+2026-12-01,2026-12-01,10,12/1 日股收盤,日經 +0.47% 收 60355.85,亞洲晶片股在前一天大漲 7% 後只再漲約 0.2%,亞洲股市,SMH,neutral,https://fourweekmba.com/ai-asias-ai-chip-stocks-add-0-2-a-day-after-a-7-surge
