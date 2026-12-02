@@ -309,3 +309,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-12-01,2026-12-01,8,12/1 預定,今天公布 ISM 製造業指數與 JOLTS 職缺,ISM 預估約 55（前值 55.5），JOLTS 預估約 740 萬,總經,VOO,neutral,https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html
 2026-12-01,2026-12-01,9,12/1 盤後,Marvell 今天盤後公布財報,財測營收 31.5 億美元（±5%），是 AI 客製晶片指標,財報,SMH;SOX,neutral,https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results
 2026-12-01,2026-12-01,10,12/1 日股收盤,日經 +0.47% 收 60355.85,亞洲晶片股在前一天大漲 7% 後只再漲約 0.2%,亞洲股市,SMH,neutral,https://fourweekmba.com/ai-asias-ai-chip-stocks-add-0-2-a-day-after-a-7-surge
+2026-12-02,2026-12-02,1,12/2 台股收盤,台股開高翻黑收 −0.69%，盤中一度漲逾千點,最高 42655 後收 41252.01；台積電逆勢 +1.32% 收 2310，聯發科 −5.65%；外資小賣 2.67 億元,亞洲股市,TSM;SMH,down,https://www.cna.com.tw/news/afe/202612020165.aspx
+2026-12-02,2026-12-02,2,12/2 韓股收盤,KOSPI 連五紅收 +1.22%，盤中漲逾 3% 後收斂,收 5348.86；SK 海力士 +2.46%，三星 +1.19%；外資連四日買超,亞洲股市,MU;SMH;SOX,up,https://www.koreatimes.co.kr/economy/20261202/kospi-pares-3-intraday-gain-as-nvidia-ceos-testimony-weighs
+2026-12-02,2026-12-02,3,12/1 盤後,Marvell 財測優於預期，但盤後股價下跌約 6%,第四季營收財測約 39 億美元高於預期 37.3 億；第三季營收約 31.6 億美元，年增 52%,財報,SMH;SOX;AMD,down,https://www.asktraders.com/analysis/marvell-stock-slips-despite-guiding-revenue-above-forecasts/
+2026-12-02,2026-12-02,4,12/1,眾議員：黃仁勳閉門約談後可信度重挫,議員稱他的說法沒有說服力、記不得基本細節；黃仁勳否認提供機密,監管,NVDA,down,https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
+2026-12-02,2026-12-02,5,12/3 預定,黃仁勳週四到參議院銀行委員會公開作證,韓股盤中漲幅收斂部分歸因於作證前的觀望,監管,NVDA,neutral,https://www.koreatimes.co.kr/economy/20261202/kospi-pares-3-intraday-gain-as-nvidia-ceos-testimony-weighs
+2026-12-02,2026-12-02,6,12/2 日股收盤,日經 +0.46% 收 60632.73；軟銀盤中漲 5.7% 後收 −3.1%,亞洲 AI 漲勢在盤中消退,亞洲股市,SMH,down,https://www.ntg24.de/Asien-Schluss-AI-Rally-verpufft-SoftBank-und-Taiwan-drehen-ins-Minus-02122026-MF
+2026-12-02,2026-12-02,7,12/2,摩根士丹利把 KOSPI 2027 年底目標由 9000 下修到 7000,理由是半導體超級循環可能放緩,半導體,MU;SMH,down,https://www.koreaherald.com/article/10957191
+2026-12-02,2026-12-02,8,12/1 收盤,美股四大指數收紅，費半 +4.71%,AMD +8.4%、博通 +5.41%、美光 +5.96%；製造業數據亮眼,美股,SMH;SOX;AMD;MU,up,https://news.cnyes.com/news/id/6677098
+2026-12-02,2026-12-02,9,12/1,研調：明年 ASIC 出貨可能首度超越 GPU,DIGITIMES 估新管制讓輝達少出貨約 50 萬顆,半導體,NVDA;AMD,down,https://www.cna.com.tw/news/afe/202612010165.aspx
+2026-12-02,2026-12-02,10,12/2,台股分析師：指數回到 11 月中高點區，下週聯準會利率決策前觀望,連漲四天後獲利了結,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612020165.aspx
