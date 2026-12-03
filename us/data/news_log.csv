@@ -319,3 +319,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-12-02,2026-12-02,8,12/1 收盤,美股四大指數收紅，費半 +4.71%,AMD +8.4%、博通 +5.41%、美光 +5.96%；製造業數據亮眼,美股,SMH;SOX;AMD;MU,up,https://news.cnyes.com/news/id/6677098
 2026-12-02,2026-12-02,9,12/1,研調：明年 ASIC 出貨可能首度超越 GPU,DIGITIMES 估新管制讓輝達少出貨約 50 萬顆,半導體,NVDA;AMD,down,https://www.cna.com.tw/news/afe/202612010165.aspx
 2026-12-02,2026-12-02,10,12/2,台股分析師：指數回到 11 月中高點區，下週聯準會利率決策前觀望,連漲四天後獲利了結,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612020165.aspx
+2026-12-03,2026-12-03,1,12/3 日股收盤,日經 +1.61% 收 61609.90，軟銀 +8.74%、愛德萬 +6.53%,東京威力 +4.48%；連六紅,亞洲股市,SMH;SOX;NVDA,up,https://mlq.ai/news/kospi-jumps-32-to-5518-as-power-equipment-stocks-surge-nikkei-up-16/
+2026-12-03,2026-12-03,2,12/3 韓股收盤,KOSPI +3.17% 收 5518.27，連六紅重回 5500,SK 海力士 +3.56%，三星 +2.81%；電力設備股大漲,亞洲股市,MU;SMH;SOX,up,https://www.koreatimes.co.kr/economy/20261203/kospi-rises-for-6th-day-to-hit-5500
+2026-12-03,2026-12-03,3,12/3 台股收盤,台股 +1.92% 收 42043.09，台達電、台光電漲停,台積電 +0.22% 收 2315；三大法人買超 526 億元,亞洲股市,TSM;SMH,up,https://www.cna.com.tw/news/afe/202612030137.aspx
+2026-12-03,2026-12-03,4,12/3 美東 10:00,黃仁勳今天到參議院銀行委員會首次公開作證,書面證詞稱不認為 Megaspeed 把晶片轉運到中國,監管,NVDA,down,https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html
+2026-12-03,2026-12-03,5,12/2,輝達法務長眾議院證詞與黃仁勳說法矛盾,眾議員 Mast 說證詞「完全」與前一天黃仁勳的說法相反,監管,NVDA,down,https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539
+2026-12-03,2026-12-03,6,12/2 收盤,美股 AI 股走跌：輝達 −3%，費半 −2.59%,那指 −0.45%；資金轉向醫療與金融，道瓊 +0.63% 連七紅,美股,NVDA;SMH;SOX,down,https://cna.com.tw/news/afe/202612030015.aspx
+2026-12-03,2026-12-03,7,12/2,TechCrunch：黃仁勳閉門聽證一言以蔽之「糟糕」,閉門約談長達 12 小時,監管,NVDA,down,https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/
+2026-12-03,2026-12-03,8,12/4 預定,週五公布 11 月非農就業,市場預估新增約 9 萬人,利率,VOO;QQQ;NASDAQ,neutral,https://www.xtb.com/en/market-analysis/morning-wrap-bitcoin-prices-plunge-the-dollar-holds-its-ground-ahead-of-tomorrow-s-nfp
+2026-12-03,2026-12-03,9,12/3,比特幣重挫，美元在非農前持穩,風險資產情緒分歧,總經,QQQ,neutral,https://www.xtb.com/en/market-analysis/morning-wrap-bitcoin-prices-plunge-the-dollar-holds-its-ground-ahead-of-tomorrow-s-nfp
+2026-12-03,2026-12-03,10,12/8～9,聯準會下週開會，市場已反映升息,台股分析師稱決策前觀望,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612020165.aspx
