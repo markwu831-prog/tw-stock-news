@@ -329,3 +329,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-12-03,2026-12-03,8,12/4 預定,週五公布 11 月非農就業,市場預估新增約 9 萬人,利率,VOO;QQQ;NASDAQ,neutral,https://www.xtb.com/en/market-analysis/morning-wrap-bitcoin-prices-plunge-the-dollar-holds-its-ground-ahead-of-tomorrow-s-nfp
 2026-12-03,2026-12-03,9,12/3,比特幣重挫，美元在非農前持穩,風險資產情緒分歧,總經,QQQ,neutral,https://www.xtb.com/en/market-analysis/morning-wrap-bitcoin-prices-plunge-the-dollar-holds-its-ground-ahead-of-tomorrow-s-nfp
 2026-12-03,2026-12-03,10,12/8～9,聯準會下週開會，市場已反映升息,台股分析師稱決策前觀望,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612020165.aspx
+2026-12-04,2026-12-04,1,12/4,華爾街日報：OpenAI 營收落後內部目標,亞洲時段引爆 AI 股賣壓；軟銀盤中一度漲 15% 後收 −7%,AI,NVDA;AMD;SMH;SOX,down,https://www.koreatimes.co.kr/economy/20261204/kospis-7-day-rally-derailed-by-openai-revenue-concerns
+2026-12-04,2026-12-04,2,12/4 韓股收盤,KOSPI −5.01% 收 5241.55，結束連漲,三星 −6.07%、SK 海力士 −6.28%、三星電機 −8.96%；早盤一度漲逾 1%,亞洲股市,MU;SMH;SOX,down,https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200
+2026-12-04,2026-12-04,3,12/4 日股收盤,日經 −2.70% 收 59944.73，跌破 6 萬點,東京威力 −6.91%、愛德萬 −5.83%、軟銀 −7.04%,亞洲股市,SMH;SOX,down,https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/
+2026-12-04,2026-12-04,4,12/4 台股收盤,台股開高走低收 −2.57%（−1079.63 點），台積電 −2.38%,盤中震盪逾 1500 點，台積電、聯發科合計拖累約 500 點,亞洲股市,TSM;SMH,down,https://www.cna.com.tw/news/afe/202612040151.aspx
+2026-12-04,2026-12-04,5,12/4,台股分析：黃仁勳聽證被解讀為川普支持鬆動,賣壓由半導體擴散到 AI 伺服器、PCB、散熱族群,監管,NVDA;TSM,down,https://news.cnyes.com/news/id/6680347
+2026-12-04,2026-12-04,6,12/4 預定,美國今晚公布 11 月非農就業,經濟學家預估新增約 9 萬人,利率,VOO;QQQ;NASDAQ,neutral,https://www.thestar.com.my/business/business-news/2026/11/30/steady-jobs-to-keep-fed-focused-on-inflation
+2026-12-04,2026-12-04,7,12/3 收盤,費半 +3.90% 重回萬點，資金轉向輝達以外晶片股,AMD +7.1%、美光 +5.8%；輝達 −0.76%,美股,SMH;SOX;AMD;MU,up,https://news.cnyes.com/news/id/6679902
+2026-12-04,2026-12-04,8,12/3,黃仁勳參院作證三小時，兩黨議員反覆質疑,輝達收跌 0.76%,監管,NVDA,down,https://www.ftvnews.com.tw/news/detail/2026C04W0043
+2026-12-04,2026-12-04,9,12/3,比特幣重挫近 14%，跌回兩年前價位,加密資產疑慮,總經,QQQ;NASDAQ,down,https://money.udn.com/money/story/123398/9919327
+2026-12-04,2026-12-04,10,12/8～9,聯準會下週開會；台股法人觀望不追高,市場已反映升息,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612040151.aspx
