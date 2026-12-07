@@ -339,3 +339,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-12-04,2026-12-04,8,12/3,黃仁勳參院作證三小時，兩黨議員反覆質疑,輝達收跌 0.76%,監管,NVDA,down,https://www.ftvnews.com.tw/news/detail/2026C04W0043
 2026-12-04,2026-12-04,9,12/3,比特幣重挫近 14%，跌回兩年前價位,加密資產疑慮,總經,QQQ;NASDAQ,down,https://money.udn.com/money/story/123398/9919327
 2026-12-04,2026-12-04,10,12/8～9,聯準會下週開會；台股法人觀望不追高,市場已反映升息,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612040151.aspx
+2026-12-07,2026-12-07,1,12/4 盤後,輝達延後提交第三季 10-Q，傳財務內控有重大缺失,2006 年來首次遲交，預計 12/9 前提交；調查前業務主管與客戶的關係,監管,NVDA,down,https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+2026-12-07,2026-12-07,2,12/5,CNBC：輝達遲交 10-Q 加深投資人對黃仁勳證詞的疑慮,分析師稱關鍵在申報數字是否與國會證詞一致,監管,NVDA,down,https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html
+2026-12-07,2026-12-07,3,12/7 台股收盤,台股 −5.07%（−2077 點）收 38886.28，台積電 −5.31%,台積電史上第 3 大跌點；三大法人只賣超 207 億元，新台幣逆勢升值,亞洲股市,TSM;SMH,down,https://money.udn.com/money/story/5607/9925106
+2026-12-07,2026-12-07,4,12/7 韓股收盤,KOSPI 盤中跌近 2% 後收斂至 −0.34%,收 5223.94，低點 5128.12；三星 −1.75%、SK 海力士 −1.52%,亞洲股市,MU;SMH,neutral,https://www.koreatimes.co.kr/economy/20261207/seoul-stocks-close-tad-lower-amid-ai-volatility
+2026-12-07,2026-12-07,5,12/7 日股,日經約 −0.5%，東京威力 −3.2%、軟銀 −2.6%,未查到確認的收盤數字,亞洲股市,SMH;SOX,down,https://twaslnews1.twaslnews.com/9004075/
+2026-12-07,2026-12-07,6,12/4,台積電宣布亞利桑那第 5 座晶圓廠動土,被輝達內控消息蓋過,半導體,TSM,up,https://money.udn.com/money/story/5607/9925106
+2026-12-07,2026-12-07,7,12/4 收盤,美股重挫：費半 −6.40%，輝達 −7.81%,OpenAI 營收報導、輝達延後 10-Q,美股,SMH;SOX;NVDA,down,https://news.cnyes.com/news/id/6681027
+2026-12-07,2026-12-07,8,12/4,11 月非農意外減少 6000 人，失業率 4.0%,交易員仍預期聯準會升息一碼機率逾 94%,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612050011.aspx
+2026-12-07,2026-12-07,9,12/9 預定,聯準會週三公布利率決策,市場預期升息一碼,利率,VOO;QQQ;NASDAQ,down,https://www.cna.com.tw/news/afe/202612050011.aspx
+2026-12-07,2026-12-07,10,12/4,華爾街日報：OpenAI 年化營收約 500 億美元，比內部預期低近 20%,AI 營收疑慮延續,AI,NVDA;AMD,down,https://news.cnyes.com/news/id/6681027
