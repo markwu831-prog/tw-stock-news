@@ -349,3 +349,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-12-07,2026-12-07,8,12/4,11 月非農意外減少 6000 人，失業率 4.0%,交易員仍預期聯準會升息一碼機率逾 94%,利率,VOO;QQQ;NASDAQ,neutral,https://www.cna.com.tw/news/afe/202612050011.aspx
 2026-12-07,2026-12-07,9,12/9 預定,聯準會週三公布利率決策,市場預期升息一碼,利率,VOO;QQQ;NASDAQ,down,https://www.cna.com.tw/news/afe/202612050011.aspx
 2026-12-07,2026-12-07,10,12/4,華爾街日報：OpenAI 年化營收約 500 億美元，比內部預期低近 20%,AI 營收疑慮延續,AI,NVDA;AMD,down,https://news.cnyes.com/news/id/6681027
+2026-12-08,2026-12-08,1,12/8 韓股收盤,KOSPI 開低 −2.1% 後翻紅收 +2%（5328.41）,SK 海力士 +2.92%（追加庫藏股），三星 +0.81%；法人與企業買超,亞洲股市,MU;SMH;SOX,up,https://www.koreatimes.co.kr/economy/20261208/kospi-rebounds-to-close-2-higher-on-institutional-corporate-buying
+2026-12-08,2026-12-08,2,12/8 日股收盤,日經 +0.65% 重回 6 萬點，軟銀 +7.52%、東京威力 +5.4%,亞洲 AI 股早盤下跌後翻紅,亞洲股市,SMH;SOX,up,https://fourweekmba.com/ai-asia-chip-stocks-at-the-close-8-dec-after-nvidia-drop/
+2026-12-08,2026-12-08,3,12/8 台股收盤,台股開低後翻紅收 +0.23%，台積電 −0.47%,盤中一度跌逾 600 點；台積電本地跌幅遠小於 ADR 前一晚 −4.9%,亞洲股市,TSM;SMH,up,https://www.cna.com.tw/news/afe/202612080127.aspx
+2026-12-08,2026-12-08,4,12/9 預定,輝達 10-Q 最晚明天提交，已承認財報內控有重大缺失,2006 年來首次遲交；10 月以來市值蒸發約 2.5 兆美元,監管,NVDA,down,https://journalarta.com/en/2026/12/08/nvidia-delays-10-q-filing-ai-stocks-slide-fed-rate-vote/
+2026-12-08,2026-12-08,5,12/9 美東 14:00,聯準會明天公布利率決策，升息一碼機率約 93～95%,高盛預期接下來兩次會議至少各升 2 碼,利率,VOO;QQQ;NASDAQ,down,https://journalarta.com/en/2026/12/08/nvidia-delays-10-q-filing-ai-stocks-slide-fed-rate-vote/
+2026-12-08,2026-12-08,6,本週,博通本週公布財報,AI 客製晶片需求指標,財報,SMH;SOX;AVGO,neutral,https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/
+2026-12-08,2026-12-08,7,12/7 收盤,美股重挫：費半 −3.96%，輝達 −5.72%,那指 −1.49%，標普 −1.02%,美股,SMH;SOX;NVDA,down,https://finance.ftvnews.com.tw/news/detail/2026C08W0064
+2026-12-08,2026-12-08,8,12/7,特斯拉與 SpaceX 合併談判破局，特斯拉重挫逾 10%,拖累大盤,大型科技,QQQ;NASDAQ,down,https://finance.ftvnews.com.tw/news/detail/2026C08W0064
+2026-12-08,2026-12-08,9,12/8,日本第三季 GDP 下修，經濟萎縮,東京股市不受影響,總經,VOO,neutral,https://www.ibtimes.com.au/nikkei-225-recovers-above-60000-softbank-ai-stocks-1880076
+2026-12-08,2026-12-08,10,12/8,SK 海力士追加庫藏股,企業買盤帶動韓股翻紅,半導體,MU,up,https://www.koreajoongangdaily.com/business/kospi-breaks-twoday-losing-streak-to-climb-2/13012495
