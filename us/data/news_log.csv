@@ -359,3 +359,13 @@ run_date,session,rank,published,headline,detail,category,tickers,impact,source_u
 2026-12-08,2026-12-08,8,12/7,特斯拉與 SpaceX 合併談判破局，特斯拉重挫逾 10%,拖累大盤,大型科技,QQQ;NASDAQ,down,https://finance.ftvnews.com.tw/news/detail/2026C08W0064
 2026-12-08,2026-12-08,9,12/8,日本第三季 GDP 下修，經濟萎縮,東京股市不受影響,總經,VOO,neutral,https://www.ibtimes.com.au/nikkei-225-recovers-above-60000-softbank-ai-stocks-1880076
 2026-12-08,2026-12-08,10,12/8,SK 海力士追加庫藏股,企業買盤帶動韓股翻紅,半導體,MU,up,https://www.koreajoongangdaily.com/business/kospi-breaks-twoday-losing-streak-to-climb-2/13012495
+2026-12-09,2026-12-09,1,12/9 日股收盤,日經 −1.07%，東京威力 −8.03%、愛德萬 −4.5%,軟銀 −1.8%；亞洲 AI 晶片股單日市值蒸發約 670 億美元,亞洲股市,SMH;SOX,down,https://fourweekmba.com/ai-asia-chip-stocks-at-the-close-9-dec-nvidia-10-q-deadline/
+2026-12-09,2026-12-09,2,12/9 韓股收盤,KOSPI −1.27% 收 5260.88，SK 海力士 −3.23%、三星 −2.46%,聯準會決策與輝達季報前觀望,亞洲股市,MU;SMH,down,https://www.koreatimes.co.kr/economy/20261209/korean-stocks-slide-12-on-fed-caution-ai-jitters
+2026-12-09,2026-12-09,3,12/9 台股收盤,台股 −0.88% 收 38633.29，台積電 −0.47%、聯發科 −4.5%,成交量縮到 5395 億元,亞洲股市,TSM;SMH,down,https://money.udn.com/money/story/5607/9929545
+2026-12-09,2026-12-09,4,12/9 美東 14:00,聯準會今天公布利率決策，市場幾乎完全反映升息一碼,高盛預期接下來兩次會議至少各升 2 碼,利率,VOO;QQQ;NASDAQ,down,https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-9-december-2026-ai-test
+2026-12-09,2026-12-09,5,12/9,輝達 10-Q 今天到期，已承認財報內控重大缺失,2006 年來首次遲交,監管,NVDA,down,https://fourweekmba.com/ai-asia-chip-stocks-at-the-open-9-dec-nvidia-10-q-deadline/
+2026-12-09,2026-12-09,6,12/9 盤後,博通今天盤後公布第四季財報,財測營收約 348 億美元、AI 晶片營收 217 億美元,財報,SMH;SOX;AVGO,neutral,https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-9-december-2026-ai-test
+2026-12-09,2026-12-09,7,12/9 盤後,Adobe 今天盤後公布財報,軟體股 AI 營收指標,財報,QQQ,neutral,https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-december-9-2026
+2026-12-09,2026-12-09,8,12/8 收盤,美股科技股反彈，那指 +0.84%，費半 −0.65%,晶片與大型科技股分歧；道瓊終結連三跌,美股,SMH;SOX;QQQ,neutral,https://news.cnyes.com/news/id/6685032
+2026-12-09,2026-12-09,9,12/8,AMD −2.3%、美光 −1.9%，輝達 −0.8%,晶片在聯準會與輝達季報前被減碼,美股,AMD;MU;NVDA,down,https://money.udn.com/money/story/123398/9928555
+2026-12-09,2026-12-09,10,12/4,11 月非農意外減少 6000 人,仍未改變升息預期,利率,VOO,neutral,https://www.cna.com.tw/news/afe/202612050011.aspx
